@@ -1,0 +1,1 @@
+In order to use LaTex LineFit graphs, linefit.sty must be included in the LaTex document. linefit.sty is a LaTex Style sheet that defines many of the useful functions for creating a graph in LaTex and utilizes the TikZ library.
