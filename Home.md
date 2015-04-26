@@ -1,6 +1,6 @@
 Welcome to the LineFit wiki!
 
-Here you can learn about the high level aspects and design choices of LineFit.
+Most of the documentation for coders is in the JavaDocs which can be found in the code itself or here   for an online, navigable version. However, this wiki will seek to provide a high level overview of many of the aspects and the structure of LineFit.
 
 ## Packages Overview
 
