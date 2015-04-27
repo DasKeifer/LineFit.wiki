@@ -1,3 +1,5 @@
 There currently are none...
 
-If you have a question feel free to email me at KRJuggling@gmail.com and I will help you as best as I can.
+There is also a discussions page as part of the SourceForge side of this project and any bugs/suggestions/comments should be made on SourceForge at <https://sourceforge.net/projects/linefit/> under the tickets or discussion tabs.
+
+Thanks!
