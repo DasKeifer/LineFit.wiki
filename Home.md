@@ -1,6 +1,16 @@
-Welcome to the LineFit wiki!
+# LineFit
+A simple and intuitive open source graphing program designed for educational uses.
 
-Most of the documentation for coders is in the JavaDocs which can be found in the code itself or here   for an online, navigable version. However, this wiki will seek to provide a high level overview of many of the aspects and the structure of LineFit.
+To download the latest version just press this button!
+
+[![Download LineFit](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/linefit/files/latest/download)
+[![Download LineFit](https://img.shields.io/sourceforge/dt/linefit.svg)](https://sourceforge.net/projects/linefit/files/latest/download)
+
+If you are looking for help as a user, a complete user manual/help PDF file is inside of LineFit and can be accessed in the Help menu -> LineFit Help... option.
+
+Most of the documentation for coders is in the JavaDocs which can be found in the code itself or in LineFit WS\LineFit\doc\index.html for an browser, navigable version on your local machine (or even by navigating through this repo on GitHub). 
+
+This wiki will seek to provide a high level overview of many of the aspects and the structure of LineFit, since the other pieces are handled elsewhere as already mentioned, and may seem scarce because of that.
 
 ## Packages Overview
 
