@@ -8,9 +8,9 @@ To download the latest version just press this button!
 
 If you are looking for help as a user, a complete user manual/help PDF file is inside of LineFit and can be accessed in the Help menu -> LineFit Help... option.
 
-Most of the documentation for coders is in the JavaDocs which can be found in the code itself or in LineFit WS\LineFit\doc\index.html for an browser, navigable version on your local machine (or even by navigating through this repo on GitHub). 
+Most of the documentation for coders is in the JavaDocs which can be found in the code itself or at ... for an online, navigable version. 
 
-This wiki will seek to provide a high level overview of many of the aspects and the structure of LineFit, since the other pieces are handled elsewhere as already mentioned, and may seem scarce because of that.
+This wiki will seek to provide a high level overview of many of the aspects and the structure of LineFit, since the other pieces are handled elsewhere as already mentioned (with the exception of the [linefit.sty](https://github.com/darksideprogramming/LineFit/wiki/LaTex-LineFit-Graphs-%28linefit.sty%29) file), and may seem scarce because of that.
 
 ## Packages Overview
 
