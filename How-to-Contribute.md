@@ -1,1 +1,3 @@
 To contribute to this project, follow the normal GitHub model or forking your own version of the repo, cloning it down, making the desired changes, and then making a pull request. However, make sure you code is clear and that it is well documented. There is a very high chance your request will be declined if it is not documented and you will be asked to do so! Also, [here](https://github.com/darksideprogramming/LineFit/wiki/Prefered-Coding-Style) are some general coding guidelines to follow to help keep the code clear. 
+
+Also, please report any bugs or errors you found by following [this wiki page]{https://github.com/darksideprogramming/LineFit/wiki/Bug-Reporting} and submitting them to SourceForge.
